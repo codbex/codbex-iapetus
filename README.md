@@ -2,7 +2,7 @@
 
 [![Build Status](https://github.com/codbex/codbex-iapetus/actions/workflows/build.yaml/badge.svg)](https://github.com/codbex/codbex-iapetus/actions/workflows/build.yaml)
 [![Eclipse License](https://img.shields.io/badge/License-EPL%202.0-brightgreen.svg)](https://github.com/codbex/codbex-iapetus/blob/main/LICENSE)
-[![Maven Central](https://img.shields.io/maven-central/v/com.codbex.iapetus/codbex-iapetus-application.svg)](https://central.sonatype.com/namespace/com.codbex.iapetus)
+[![Release](https://img.shields.io/github/v/release/codbex/codbex-iapetus?label=release)](https://github.com/codbex/codbex-iapetus/releases/latest)
 
 Iapetus Edition provides the Integrations modeling backed by Apache Camel, management and operation components.
 
